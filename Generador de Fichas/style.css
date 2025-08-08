@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Nunito;
+}
+
+.imagenFicha{
+    width: 150px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px;
+}
+
+.div-agregar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 20px;
+    
+    width: 550px;
+    background-color: rgb(181, 204, 255);
+    border-radius: 20px;
+    
+}
+
+.titulo{
+    color: white;
+    font-weight: 800;
+    
+}
+
+label{
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    
+}
+
+input{
+    border-radius: 7px;
+    border: none;
+    padding: 3px;
+    margin: 1px 0 14px 0;
+    text-align: center;
+    color: rgb(122, 160, 241);
+}
+
+#form-agregar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.imagenAgregar{
+    color: rgb(181, 204, 255);
+    text-align: center;
+
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    width: 110px;
+    border-radius: 7px;
+
+}
+
+.imagenAgregar:hover{
+    cursor: pointer;
+}
+
+.imagenPreview{
+    background-color: white;
+    border-radius: 10px;
+    width: 170px;
+    height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.formularios{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    
+    
+
+}
+
+button{
+    color: white;
+    font-size: medium;
+    font-weight: 600;
+    text-align: center;
+
+    background-color: rgb(122, 160, 241);
+    padding: 10px;
+    width: 110px;
+    border: none;
+    border-radius: 7px;
+
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.imagenPreview img{
+    width: 180px;
+}
+
+
+/* ESTILO CONTENEDOR DE FICHAS */
+
+.contenedor-fichas{
+    background-color: rgb(240, 144, 189);
+    width: 590px;
+    border-radius: 20px;
+    padding: 15px 0;
+
+    display: flex;
+    align-items: center;
+}
+
+.imagenIcon{
+    width: 130px;
+    height: 130px;
+    overflow: hidden;
+
+    margin: 0 30px;
+
+    background-color: aliceblue;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.informacion{
+    color: white;
+}
+
+.nombreFicha{
+    font-weight: 800;
+}
+
+.edadFicha{
+    font-size:larger; 
+}
